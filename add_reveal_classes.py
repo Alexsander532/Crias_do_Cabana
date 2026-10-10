@@ -1,6 +1,8 @@
 import re
 import os
 
+import utils.transport
+import utils.session
 # Files to enhance
 files = [
     'index.html',
